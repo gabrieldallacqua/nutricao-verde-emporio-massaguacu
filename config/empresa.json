@@ -1,0 +1,16 @@
+{
+  "nome": "Nutrição Verde Empório-Massaguaçu",
+  "segmento": "Empório de Produtos Naturais e Orgânicos",
+  "bairro": "Massaguaçu",
+  "cidade": "Caraguatatuba - SP",
+  "endereco": "Av. Maria de Lourdes da Silva Kfouri, 259 - Massaguaçu, Caraguatatuba - SP",
+  "horario": "Segunda a sábado das 07:00 às 20:00; domingo das 09:00 às 15:00",
+  "whatsapp": "5512982792924",
+  "telefoneExibicao": "(12) 98279-2924",
+  "proporcaoCores": {
+    "cor1_50pct": "#F3F6F1",
+    "cor2_30pct": "#1B4A31",
+    "cor3_25pct": "#E4ECE0",
+    "cor4_15pct": "#4F8A63"
+  }
+}

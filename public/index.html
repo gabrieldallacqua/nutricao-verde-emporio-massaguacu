@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrição Verde Empório-Massaguaçu | Dashboard de Atendimento &amp; Produtos Naturais</title>
+  <meta name="description" content="Nutrição Verde Empório-Massaguaçu na Av. Maria de Lourdes da Silva Kfouri, 259, em Caraguatatuba - SP. Produtos naturais e orgânicos.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR DO DASHBOARD -->
+  <header class="topbar-dash" id="topo">
+    <div class="container topbar-flex">
+      <a href="#dashboard-top" class="marca-dash" aria-label="Nutrição Verde Empório-Massaguaçu">
+        <span class="marca-icone-box" aria-hidden="true">
+          <svg class="icone-folha-real" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </span>
+        <span class="marca-titulos">
+          <strong>NUTRIÇÃO VERDE</strong>
+          <small>DASHBOARD • MASSAGUAÇU</small>
+        </span>
+      </a>
+
+      <button class="btn-menu-dash" id="botao-menu" type="button" aria-label="Abrir navegação" aria-expanded="false" aria-controls="nav-dash">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="nav-dash" id="nav-dash" aria-label="Seções do dashboard">
+        <a href="#painel-operacional"><i data-lucide="layout-grid" aria-hidden="true"></i><span>Painel</span></a>
+        <a href="#modulos-emporio"><i data-lucide="layers" aria-hidden="true"></i><span>Módulos</span></a>
+        <a href="#ficha-maps"><i data-lucide="map-pin" aria-hidden="true"></i><span>Maps</span></a>
+        <a href="#pedido-direto" class="nav-dash-cta"><i data-lucide="send" aria-hidden="true"></i><span>Encomendar</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="dashboard-top">
+    <!-- CABEÇALHO DO DASHBOARD ASSIMÉTRICO (LATERAL ESQUERDA + RESUMO OPERACIONAL DIREITO) -->
+    <section class="dash-hero">
+      <div class="container dash-hero-grid">
+        <div class="dash-intro">
+          <div class="dash-pill-linha">
+            <span class="dash-chip"><i data-lucide="compass" aria-hidden="true"></i><span>Caraguatatuba - SP</span></span>
+            <span class="dash-chip"><i data-lucide="leaf" aria-hidden="true"></i><span>Naturais &amp; Orgânicos</span></span>
+          </div>
+
+          <h1>Central de atendimento e vitrine do Nutrição Verde.</h1>
+          <p class="dash-sub">
+            Organização em grade modular para consultar horários, localização na Av. Maria de Lourdes da Silva Kfouri, 259, acessar as fotos oficiais no Google Maps e iniciar pedidos no WhatsApp.
+          </p>
+
+          <div class="dash-acoes-topo">
+            <div class="cta-confirmar-grupo">
+              <a href="#pedido-direto" class="btn btn-confirmar">
+                <i data-lucide="check-circle-2" aria-hidden="true"></i>
+                <span>Confirmar pedido</span>
+              </a>
+              <a href="https://wa.me/5512982792924?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20o%20Nutri%C3%A7%C3%A3o%20Verde%20Emp%C3%B3rio%20no%20Massagua%C3%A7u." target="_blank" rel="noopener noreferrer" class="btn-saida-externa" aria-label="Abrir WhatsApp em nova aba">
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Nutri%C3%A7%C3%A3o+Verde+Emp%C3%B3rio+Av.+Maria+de+Lourdes+da+Silva+Kfouri,+259+-+Massagua%C3%A7u,+Caraguatatuba+-+SP" target="_blank" rel="noopener noreferrer" class="btn btn-painel-borda">
+              <i data-lucide="external-link" aria-hidden="true"></i>
+              <span>Ficha no Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- WIDGET LATERAL DIREITO (STATUS OPERACIONAL + MÉTRICAS DE ATENDIMENTO) -->
+        <aside class="dash-widget-status" id="painel-operacional" aria-label="Resumo operacional">
+          <div class="widget-cabecalho">
+            <span class="widget-titulo"><i data-lucide="activity" aria-hidden="true"></i><span>Resumo Operacional</span></span>
+            <span class="widget-tag">Massaguaçu</span>
+          </div>
+
+          <div class="widget-metricas">
+            <div class="mini-card">
+              <span class="mini-icone icone-relogio" aria-hidden="true"><i data-lucide="clock"></i></span>
+              <div>
+                <small>Seg a Sáb</small>
+                <strong>07:00 – 20:00</strong>
+              </div>
+            </div>
+            <div class="mini-card">
+              <span class="mini-icone icone-sol" aria-hidden="true"><i data-lucide="sun"></i></span>
+              <div>
+                <small>Domingo</small>
+                <strong>09:00 – 15:00</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="widget-bloco-info">
+            <div class="widget-linha">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <span>Av. Maria de Lourdes da Silva Kfouri, 259 - Massaguaçu, Caraguatatuba - SP</span>
+            </div>
+            <div class="widget-linha">
+              <i data-lucide="phone-call" aria-hidden="true"></i>
+              <span>(12) 98279-2924 • Canal direto WhatsApp</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- GRADE DE CARDS COM MÚLTIPLOS ÍCONES E HOVER INTERATIVO (POSICIONAMENTO EM 3 COLUNAS + DESTAQUE) -->
+    <section class="secao-dash secao-tintada" id="modulos-emporio">
+      <div class="container">
+        <div class="dash-section-header">
+          <div>
+            <span class="dash-kicker"><i data-lucide="grid" aria-hidden="true"></i><span>Módulos do Empório</span></span>
+            <h2>Cartões de rotina, curadoria e atendimento</h2>
+          </div>
+          <p>Passe o cursor sobre cada cartão para inspecionar os ícones e ações rápidas.</p>
+        </div>
+
+        <div class="grid-cards-dash">
+          <article class="card-dash">
+            <div class="card-dash-topo">
+              <span class="box-icone icone-broto" aria-hidden="true"><i data-lucide="sprout"></i></span>
+              <span class="badge-card"><i data-lucide="sparkles" aria-hidden="true"></i><span>Curadoria</span></span>
+            </div>
+            <h3>Produtos Naturais</h3>
+            <p>Seleção de itens naturais para compor refeições equilibradas e rotina saudável no bairro.</p>
+            <div class="card-dash-rodape">
+              <span class="card-micro-icones" aria-hidden="true">
+                <i data-lucide="wheat"></i>
+                <i data-lucide="cup-soda"></i>
+              </span>
+              <a href="#pedido-direto" class="card-acao-link">
+                <span>Consultar itens</span>
+                <i data-lucide="chevron-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-dash card-dash-destaque">
+            <div class="card-dash-topo">
+              <span class="box-icone icone-balanca" aria-hidden="true"><i data-lucide="scale"></i></span>
+              <span class="badge-card"><i data-lucide="shield-check" aria-hidden="true"></i><span>Orgânicos</span></span>
+            </div>
+            <h3>Linha Orgânica</h3>
+            <p>Alternativas orgânicas voltadas a quem busca escolhas mais limpas e transparentes.</p>
+            <div class="card-dash-rodape">
+              <span class="card-micro-icones" aria-hidden="true">
+                <i data-lucide="carrot"></i>
+                <i data-lucide="check"></i>
+              </span>
+              <a href="#pedido-direto" class="card-acao-link">
+                <span>Verificar linha</span>
+                <i data-lucide="chevron-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-dash">
+            <div class="card-dash-topo">
+              <span class="box-icone icone-pacote" aria-hidden="true"><i data-lucide="package"></i></span>
+              <span class="badge-card"><i data-lucide="truck" aria-hidden="true"></i><span>Encomendas</span></span>
+            </div>
+            <h3>Pedidos e Reservas</h3>
+            <p>Combine consultas, disponibilidade de produtos e reservas direto pelo WhatsApp da loja.</p>
+            <div class="card-dash-rodape">
+              <span class="card-micro-icones" aria-hidden="true">
+                <i data-lucide="message-square"></i>
+                <i data-lucide="clipboard-check"></i>
+              </span>
+              <a href="https://wa.me/5512982792924?text=Ol%C3%A1%2C%20gostaria%20de%20fazer%20uma%20encomenda%20no%20Nutri%C3%A7%C3%A3o%20Verde%20Emp%C3%B3rio." target="_blank" rel="noopener noreferrer" class="card-acao-link">
+                <span>Abrir WhatsApp</span>
+                <i data-lucide="chevron-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-dash">
+            <div class="card-dash-topo">
+              <span class="box-icone icone-engrenagem" aria-hidden="true"><i data-lucide="clock-8"></i></span>
+              <span class="badge-card"><i data-lucide="calendar" aria-hidden="true"></i><span>Agenda</span></span>
+            </div>
+            <h3>Horários Estendidos</h3>
+            <p>Aberto de segunda a sábado das 07h às 20h e aos domingos das 09h às 15h.</p>
+            <div class="card-dash-rodape">
+              <span class="card-micro-icones" aria-hidden="true">
+                <i data-lucide="sunrise"></i>
+                <i data-lucide="sunset"></i>
+              </span>
+              <a href="#ficha-maps" class="card-acao-link">
+                <span>Ver agenda</span>
+                <i data-lucide="chevron-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-dash">
+            <div class="card-dash-topo">
+              <span class="box-icone icone-bussola" aria-hidden="true"><i data-lucide="map-pinned"></i></span>
+              <span class="badge-card"><i data-lucide="navigation" aria-hidden="true"></i><span>Acesso</span></span>
+            </div>
+            <h3>Avenida do Massaguaçu</h3>
+            <p>Av. Maria de Lourdes da Silva Kfouri, 259 - Massaguaçu, Caraguatatuba - SP.</p>
+            <div class="card-dash-rodape">
+              <span class="card-micro-icones" aria-hidden="true">
+                <i data-lucide="pin"></i>
+                <i data-lucide="route"></i>
+              </span>
+              <a href="https://www.google.com/maps/search/?api=1&query=Av.+Maria+de+Lourdes+da+Silva+Kfouri,+259+-+Massagua%C3%A7u,+Caraguatatuba+-+SP" target="_blank" rel="noopener noreferrer" class="card-acao-link">
+                <span>Traçar rota</span>
+                <i data-lucide="chevron-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card-dash">
+            <div class="card-dash-topo">
+              <span class="box-icone icone-folha-card" aria-hidden="true"><i data-lucide="image"></i></span>
+              <span class="badge-card"><i data-lucide="camera" aria-hidden="true"></i><span>Maps</span></span>
+            </div>
+            <h3>Fotos Oficiais no Maps</h3>
+            <p>Acesse as fotos cadastradas na ficha do Google Maps sem uso de imagens externas genéricas.</p>
+            <div class="card-dash-rodape">
+              <span class="card-micro-icones" aria-hidden="true">
+                <i data-lucide="eye"></i>
+                <i data-lucide="link-2"></i>
+              </span>
+              <a href="https://www.google.com/maps/search/?api=1&query=Nutri%C3%A7%C3%A3o+Verde+Emp%C3%B3rio+Av.+Maria+de+Lourdes+da+Silva+Kfouri,+259+-+Massagua%C3%A7u,+Caraguatatuba+-+SP" target="_blank" rel="noopener noreferrer" class="card-acao-link">
+                <span>Ver no Maps</span>
+                <i data-lucide="chevron-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LAYOUT INVERTIDO: FORMULÁRIO À ESQUERDA + FICHA MAPS À DIREITA -->
+    <section class="secao-dash" id="ficha-maps">
+      <div class="container invert-grid">
+        <div class="painel-form-dash" id="pedido-direto">
+          <div class="painel-form-topo">
+            <span class="dash-kicker"><i data-lucide="message-circle" aria-hidden="true"></i><span>Canal de Atendimento</span></span>
+            <h3>Enviar consulta ou pedido</h3>
+            <p>Preencha os campos para montar a mensagem e abrir o WhatsApp do empório.</p>
+          </div>
+
+          <form class="form-dash" id="form-contato" novalidate>
+            <div id="aviso-form" class="aviso-dash" role="status" hidden></div>
+
+            <div class="campo-dash">
+              <label for="nome"><i data-lucide="user" aria-hidden="true"></i><span>Seu nome *</span></label>
+              <input id="nome" name="nome" type="text" required autocomplete="name" placeholder="Digite seu nome">
+            </div>
+
+            <div class="campo-dash">
+              <label for="telefone"><i data-lucide="phone" aria-hidden="true"></i><span>WhatsApp com DDD *</span></label>
+              <input id="telefone" name="telefone" type="tel" required autocomplete="tel" placeholder="(12) 98279-2924">
+            </div>
+
+            <div class="campo-dash">
+              <label for="motivo"><i data-lucide="list-filter" aria-hidden="true"></i><span>Assunto *</span></label>
+              <select id="motivo" name="motivo" required>
+                <option value="" selected disabled>Selecione uma opção</option>
+                <option value="Consulta de produtos naturais e orgânicos">Consulta de produtos naturais e orgânicos</option>
+                <option value="Encomenda ou reserva de itens">Encomenda ou reserva de itens</option>
+                <option value="Horário e localização no Massaguaçu">Horário e localização no Massaguaçu</option>
+                <option value="Outros assuntos">Outros assuntos</option>
+              </select>
+            </div>
+
+            <div class="campo-dash">
+              <label for="mensagem"><i data-lucide="file-text" aria-hidden="true"></i><span>Mensagem (opcional)</span></label>
+              <textarea id="mensagem" name="mensagem" rows="3" placeholder="Ex: Gostaria de consultar disponibilidade de produtos naturais..."></textarea>
+            </div>
+
+            <div class="cta-confirmar-grupo cta-confirmar-bloco">
+              <button type="submit" class="btn btn-confirmar" id="botao-enviar">
+                <i data-lucide="send" aria-hidden="true"></i>
+                <span>Confirmar e abrir WhatsApp</span>
+              </button>
+              <button type="button" class="btn-saida-externa" id="botao-atalho-wa" aria-label="Abrir WhatsApp direto">
+                <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="painel-maps-lateral">
+          <div class="maps-lateral-topo">
+            <span class="dash-kicker"><i data-lucide="map-pin" aria-hidden="true"></i><span>Ficha do Google Maps</span></span>
+            <span class="place-id-tag">ChIJg-ILJp1hzZQRsoezZzWQxdU</span>
+          </div>
+
+          <h3>Nutrição Verde Empório-Massaguaçu</h3>
+          <p class="maps-sub">Produtos Naturais e Orgânicos • Caraguatatuba - SP</p>
+
+          <div class="maps-dados">
+            <div class="dado-item">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+              <div>
+                <strong>Endereço</strong>
+                <span>Av. Maria de Lourdes da Silva Kfouri, 259 - Massaguaçu, Caraguatatuba - SP</span>
+              </div>
+            </div>
+            <div class="dado-item">
+              <i data-lucide="clock" aria-hidden="true"></i>
+              <div>
+                <strong>Horário</strong>
+                <span>Segunda a sábado das 07:00 às 20:00; domingo das 09:00 às 15:00</span>
+              </div>
+            </div>
+            <div class="dado-item">
+              <i data-lucide="phone" aria-hidden="true"></i>
+              <div>
+                <strong>Telefone</strong>
+                <span>(12) 98279-2924</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="maps-nota">
+            As fotos reais do estabelecimento ficam disponíveis diretamente na ficha oficial do Google Maps.
+          </p>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=Nutri%C3%A7%C3%A3o+Verde+Emp%C3%B3rio+Av.+Maria+de+Lourdes+da+Silva+Kfouri,+259+-+Massagua%C3%A7u,+Caraguatatuba+-+SP" target="_blank" rel="noopener noreferrer" class="btn btn-painel-borda btn-full">
+            <i data-lucide="external-link" aria-hidden="true"></i>
+            <span>Abrir fotos e ficha no Google Maps</span>
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ COMPACTO DE DASHBOARD -->
+  <footer class="rodape-dash">
+    <div class="container rodape-dash-linha">
+      <div class="rodape-info">
+        <strong>Nutrição Verde Empório-Massaguaçu</strong>
+        <span>Av. Maria de Lourdes da Silva Kfouri, 259 - Massaguaçu, Caraguatatuba - SP • (12) 98279-2924</span>
+      </div>
+      <div class="rodape-atalhos">
+        <a href="https://wa.me/5512982792924" target="_blank" rel="noopener noreferrer"><i data-lucide="message-circle" aria-hidden="true"></i><span>WhatsApp</span></a>
+        <a href="#dashboard-top"><i data-lucide="arrow-up" aria-hidden="true"></i><span>Topo</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "nutricao-verde-emporio-massaguacu",
+  "version": "3.0.0",
+  "description": "Dashboard e site institucional para Nutrição Verde Empório-Massaguaçu em Caraguatatuba - SP",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
